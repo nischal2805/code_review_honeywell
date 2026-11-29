@@ -13,3 +13,18 @@ addopts = "--cov=rag_engine --cov-report=term-missing -v"
 
 [tool.ruff]
 line-length = 100
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = [
+    "rag_engine*",
+    "ui*"
+]
+exclude = [
+    "samples*",
+    "findings*",
+    "lru_docs*",
+    "sample_codebase*",
+    "sample_codebase_2*",
+    "tests*"
+]
